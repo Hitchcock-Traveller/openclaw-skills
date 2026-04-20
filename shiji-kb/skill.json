@@ -1,0 +1,43 @@
+{
+  "name": "shiji-kb",
+  "display_name": "《史记》知识库",
+  "description": "《史记》实体标注与知识库构建系统。包含古籍校勘、实体标注、结构分析、事件构建、关系构建、逻辑推理、本体构造、知识库管驭、应用构造、项目管理等完整技能体系。",
+  "version": "1.0.0",
+  "author": "baojie",
+  "license": "MIT",
+  "repository": "https://github.com/baojie/shiji-kb",
+  "category": "知识管理",
+  "keywords": [
+    "史记",
+    "shiji",
+    "古籍",
+    "知识库",
+    "实体标注",
+    "关系构建",
+    "事件抽取",
+    "本体构造",
+    "古籍校勘"
+  ],
+  "architecture": {
+    "skill_md_files": 96,
+    "design": "multi-agent knowledge base system — 14 META files + INDEX + 10 core SKILL modules (00-10) with sub-skills"
+  },
+  "compatibility": {
+    "agents": ["openclaw"],
+    "minVersion": "2025.1.0"
+  },
+  "index_file": "INDEX.md",
+  "modules": {
+    "SKILL_00": "管线总览",
+    "SKILL_01": "古籍校勘",
+    "SKILL_02": "结构分析",
+    "SKILL_03": "实体构建",
+    "SKILL_04": "事件构建",
+    "SKILL_05": "关系构建",
+    "SKILL_06": "本体构造",
+    "SKILL_07": "逻辑推理",
+    "SKILL_08": "知识库管驭",
+    "SKILL_09": "应用构造",
+    "SKILL_10": "项目管理"
+  }
+}
